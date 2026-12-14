@@ -27,4 +27,10 @@ The merged schema is written to `schemas/schema.graphql`.
 
 ---
 
+## Releasing
+
+marketplace-ui is released from [platform-mesh/ui](https://github.com/platform-mesh/ui), where it lives in `apps/marketplace-ui`. See [Releasing](https://github.com/platform-mesh/ui/blob/main/RELEASING.md) there.
+
+---
+
 <p align="center"><img alt="Bundesministerium für Wirtschaft und Energie (BMWE)-EU funding logo" src="https://apeirora.eu/assets/img/BMWK-EU.png" width="400"/></p>
